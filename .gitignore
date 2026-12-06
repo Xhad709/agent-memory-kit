@@ -1,0 +1,25 @@
+# Byte-compiled / packaging
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Never commit live personal memory vaults if placed inside repo
+my-memory/
+private-memory/
+*.bak
+HANDOFF.md
+HANDOFF-*.md
